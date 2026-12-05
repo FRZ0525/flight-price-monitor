@@ -3,27 +3,27 @@
   "data": {
     "query": {
       "from": {
-        "code": "CAN",
-        "name": "CAN"
+        "code": "HGH",
+        "name": "HGH"
       },
       "to": {
-        "code": "CAN",
-        "name": "CAN"
+        "code": "HGH",
+        "name": "HGH"
       },
       "depart_dates": [
-        "2026-12-13",
-        "2026-12-14"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "return_dates": [
-        "2026-12-13",
-        "2026-12-14"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "platforms": [
         "qunar",
         "tongcheng"
       ],
       "threshold": 0,
-      "query_time": "2026-12-04 21:36:04"
+      "query_time": "2026-12-05 09:02:11"
     },
     "results": [
       {
@@ -36,7 +36,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 21:29:19"
+        "fetched_at": "2026-12-05 08:55:47"
       },
       {
         "platform": "tongcheng",
@@ -48,7 +48,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 21:29:48"
+        "fetched_at": "2026-12-05 08:56:08"
       },
       {
         "platform": "tongcheng",
@@ -60,7 +60,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 21:30:08"
+        "fetched_at": "2026-12-05 08:56:28"
       },
       {
         "platform": "qunar",
@@ -72,7 +72,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 21:34:55"
+        "fetched_at": "2026-12-05 09:01:18"
       },
       {
         "platform": "qunar",
@@ -84,7 +84,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 21:35:12"
+        "fetched_at": "2026-12-05 09:01:26"
       },
       {
         "platform": "tongcheng",
@@ -96,19 +96,19 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 21:35:41"
+        "fetched_at": "2026-12-05 09:01:47"
       },
       {
         "platform": "tongcheng",
         "from": "CAN",
         "to": "HGH",
         "date": "2026-12-14",
-        "price": 330.0,
+        "price": 320.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-04 21:36:04"
+        "fetched_at": "2026-12-05 09:02:11"
       }
     ],
     "summary": [
@@ -132,7 +132,7 @@
         "date": "2026-12-14",
         "per_platform": {
           "qunar": 307.0,
-          "tongcheng": 330.0
+          "tongcheng": 320.0
         },
         "min_price": 307.0,
         "best_platform": "qunar",
@@ -172,13 +172,13 @@
       "2026-12-12": {
         "qunar": [
           {
-            "t": "2026-12-04 21:29:19",
+            "t": "2026-12-05 08:55:47",
             "v": 309.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-04 21:30:08",
+            "t": "2026-12-05 08:56:28",
             "v": 299.0
           }
         ]
@@ -186,7 +186,7 @@
       "2026-12-11": {
         "tongcheng": [
           {
-            "t": "2026-12-04 21:29:48",
+            "t": "2026-12-05 08:56:08",
             "v": 329.0
           }
         ]
@@ -194,13 +194,13 @@
       "2026-12-13": {
         "qunar": [
           {
-            "t": "2026-12-04 21:34:55",
+            "t": "2026-12-05 09:01:18",
             "v": 270.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-04 21:35:41",
+            "t": "2026-12-05 09:01:47",
             "v": 270.0
           }
         ]
@@ -208,18 +208,18 @@
       "2026-12-14": {
         "qunar": [
           {
-            "t": "2026-12-04 21:35:12",
+            "t": "2026-12-05 09:01:26",
             "v": 307.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-04 21:36:04",
-            "v": 330.0
+            "t": "2026-12-05 09:02:11",
+            "v": 320.0
           }
         ]
       }
     },
-    "generated_at": "2026-12-04T21:36:55.493934Z"
+    "generated_at": "2026-12-05T09:03:01.157685Z"
   }
 }
