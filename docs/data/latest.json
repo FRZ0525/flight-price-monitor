@@ -23,7 +23,7 @@
         "tongcheng"
       ],
       "threshold": 0,
-      "query_time": "2026-12-06 08:49:03"
+      "query_time": "2026-12-06 21:19:03"
     },
     "results": [
       {
@@ -36,19 +36,19 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-06 08:42:06"
+        "fetched_at": "2026-12-06 21:12:18"
       },
       {
         "platform": "tongcheng",
         "from": "HGH",
         "to": "CAN",
         "date": "2026-12-11",
-        "price": 329.0,
+        "price": 360.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-06 08:42:33"
+        "fetched_at": "2026-12-06 21:12:47"
       },
       {
         "platform": "tongcheng",
@@ -60,7 +60,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-06 08:42:56"
+        "fetched_at": "2026-12-06 21:13:10"
       },
       {
         "platform": "qunar",
@@ -72,7 +72,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-06 08:48:06"
+        "fetched_at": "2026-12-06 21:18:08"
       },
       {
         "platform": "qunar",
@@ -84,7 +84,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-06 08:48:19"
+        "fetched_at": "2026-12-06 21:18:19"
       },
       {
         "platform": "tongcheng",
@@ -96,7 +96,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-06 08:48:44"
+        "fetched_at": "2026-12-06 21:18:42"
       },
       {
         "platform": "tongcheng",
@@ -108,7 +108,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-06 08:49:03"
+        "fetched_at": "2026-12-06 21:19:03"
       }
     ],
     "summary": [
@@ -145,9 +145,9 @@
         "to": "CAN",
         "date": "2026-12-11",
         "per_platform": {
-          "tongcheng": 329.0
+          "tongcheng": 360.0
         },
-        "min_price": 329.0,
+        "min_price": 360.0,
         "best_platform": "tongcheng",
         "best_flight": "",
         "best_depart_time": "",
@@ -172,13 +172,13 @@
       "2026-12-12": {
         "qunar": [
           {
-            "t": "2026-12-06 08:42:06",
+            "t": "2026-12-06 21:12:18",
             "v": 279.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-06 08:42:56",
+            "t": "2026-12-06 21:13:10",
             "v": 269.0
           }
         ]
@@ -186,21 +186,21 @@
       "2026-12-11": {
         "tongcheng": [
           {
-            "t": "2026-12-06 08:42:33",
-            "v": 329.0
+            "t": "2026-12-06 21:12:47",
+            "v": 360.0
           }
         ]
       },
       "2026-12-13": {
         "qunar": [
           {
-            "t": "2026-12-06 08:48:06",
+            "t": "2026-12-06 21:18:08",
             "v": 270.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-06 08:48:44",
+            "t": "2026-12-06 21:18:42",
             "v": 270.0
           }
         ]
@@ -208,18 +208,18 @@
       "2026-12-14": {
         "qunar": [
           {
-            "t": "2026-12-06 08:48:19",
+            "t": "2026-12-06 21:18:19",
             "v": 297.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-06 08:49:03",
+            "t": "2026-12-06 21:19:03",
             "v": 310.0
           }
         ]
       }
     },
-    "generated_at": "2026-12-06T08:50:06.625099Z"
+    "generated_at": "2026-12-06T21:19:58.275766Z"
   }
 }
