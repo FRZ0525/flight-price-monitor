@@ -3,16 +3,16 @@
   "data": {
     "query": {
       "from": {
-        "code": "HGH",
-        "name": "HGH"
+        "code": "CAN",
+        "name": "CAN"
       },
       "to": {
         "code": "HGH",
         "name": "HGH"
       },
       "depart_dates": [
-        "2026-12-11",
-        "2026-12-12"
+        "2026-12-13",
+        "2026-12-14"
       ],
       "return_dates": [
         "2026-12-11",
@@ -23,7 +23,7 @@
         "tongcheng"
       ],
       "threshold": 0,
-      "query_time": "2026-12-09 12:37:27"
+      "query_time": "2026-12-10 04:10:07"
     },
     "results": [
       {
@@ -36,7 +36,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-09 12:30:29"
+        "fetched_at": "2026-12-10 04:03:04"
       },
       {
         "platform": "tongcheng",
@@ -48,7 +48,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-09 12:30:53"
+        "fetched_at": "2026-12-10 04:03:27"
       },
       {
         "platform": "tongcheng",
@@ -60,7 +60,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-09 12:31:12"
+        "fetched_at": "2026-12-10 04:03:53"
       },
       {
         "platform": "qunar",
@@ -72,7 +72,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-09 12:36:29"
+        "fetched_at": "2026-12-10 04:09:04"
       },
       {
         "platform": "qunar",
@@ -84,19 +84,19 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-09 12:36:39"
+        "fetched_at": "2026-12-10 04:09:17"
       },
       {
         "platform": "tongcheng",
         "from": "CAN",
         "to": "HGH",
         "date": "2026-12-13",
-        "price": 360.0,
+        "price": 340.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-09 12:37:03"
+        "fetched_at": "2026-12-10 04:09:44"
       },
       {
         "platform": "tongcheng",
@@ -108,7 +108,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-09 12:37:27"
+        "fetched_at": "2026-12-10 04:10:07"
       }
     ],
     "summary": [
@@ -118,7 +118,7 @@
         "date": "2026-12-13",
         "per_platform": {
           "qunar": 337.0,
-          "tongcheng": 360.0
+          "tongcheng": 340.0
         },
         "min_price": 337.0,
         "best_platform": "qunar",
@@ -172,13 +172,13 @@
       "2026-12-12": {
         "qunar": [
           {
-            "t": "2026-12-09 12:30:29",
+            "t": "2026-12-10 04:03:04",
             "v": 260.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-09 12:31:12",
+            "t": "2026-12-10 04:03:53",
             "v": 260.0
           }
         ]
@@ -186,7 +186,7 @@
       "2026-12-11": {
         "tongcheng": [
           {
-            "t": "2026-12-09 12:30:53",
+            "t": "2026-12-10 04:03:27",
             "v": 300.0
           }
         ]
@@ -194,32 +194,32 @@
       "2026-12-13": {
         "qunar": [
           {
-            "t": "2026-12-09 12:36:29",
+            "t": "2026-12-10 04:09:04",
             "v": 337.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-09 12:37:03",
-            "v": 360.0
+            "t": "2026-12-10 04:09:44",
+            "v": 340.0
           }
         ]
       },
       "2026-12-14": {
         "qunar": [
           {
-            "t": "2026-12-09 12:36:39",
+            "t": "2026-12-10 04:09:17",
             "v": 279.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-09 12:37:27",
+            "t": "2026-12-10 04:10:07",
             "v": 269.0
           }
         ]
       }
     },
-    "generated_at": "2026-12-09T12:38:30.031514Z"
+    "generated_at": "2026-12-10T04:11:06.323971Z"
   }
 }
