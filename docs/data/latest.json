@@ -3,27 +3,27 @@
   "data": {
     "query": {
       "from": {
-        "code": "HGH",
-        "name": "HGH"
+        "code": "CAN",
+        "name": "CAN"
       },
       "to": {
-        "code": "HGH",
-        "name": "HGH"
+        "code": "CAN",
+        "name": "CAN"
       },
       "depart_dates": [
-        "2026-12-11",
-        "2026-12-12"
+        "2026-12-13",
+        "2026-12-14"
       ],
       "return_dates": [
-        "2026-12-11",
-        "2026-12-12"
+        "2026-12-13",
+        "2026-12-14"
       ],
       "platforms": [
         "qunar",
         "tongcheng"
       ],
       "threshold": 0,
-      "query_time": "2026-12-13 05:19:07"
+      "query_time": "2026-12-13 22:52:32"
     },
     "results": [
       {
@@ -31,84 +31,84 @@
         "from": "HGH",
         "to": "CAN",
         "date": "2026-12-12",
-        "price": 300.0,
+        "price": 210.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-13 05:11:56"
+        "fetched_at": "2026-12-13 22:45:36"
       },
       {
         "platform": "tongcheng",
         "from": "HGH",
         "to": "CAN",
         "date": "2026-12-11",
-        "price": 300.0,
+        "price": 200.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-13 05:12:22"
+        "fetched_at": "2026-12-13 22:45:57"
       },
       {
         "platform": "tongcheng",
         "from": "HGH",
         "to": "CAN",
         "date": "2026-12-12",
-        "price": 300.0,
+        "price": 200.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-13 05:12:47"
+        "fetched_at": "2026-12-13 22:46:17"
       },
       {
         "platform": "qunar",
         "from": "CAN",
         "to": "HGH",
         "date": "2026-12-13",
-        "price": 300.0,
+        "price": 250.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-13 05:18:16"
+        "fetched_at": "2026-12-13 22:51:29"
       },
       {
         "platform": "qunar",
         "from": "CAN",
         "to": "HGH",
         "date": "2026-12-14",
-        "price": 200.0,
+        "price": 250.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-13 05:18:23"
+        "fetched_at": "2026-12-13 22:51:39"
       },
       {
         "platform": "tongcheng",
         "from": "CAN",
         "to": "HGH",
         "date": "2026-12-13",
-        "price": 300.0,
+        "price": 250.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-13 05:18:41"
+        "fetched_at": "2026-12-13 22:52:07"
       },
       {
         "platform": "tongcheng",
         "from": "CAN",
         "to": "HGH",
         "date": "2026-12-14",
-        "price": 200.0,
+        "price": 250.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-13 05:19:07"
+        "fetched_at": "2026-12-13 22:52:32"
       }
     ],
     "summary": [
@@ -117,10 +117,10 @@
         "to": "HGH",
         "date": "2026-12-13",
         "per_platform": {
-          "qunar": 300.0,
-          "tongcheng": 300.0
+          "qunar": 250.0,
+          "tongcheng": 250.0
         },
-        "min_price": 300.0,
+        "min_price": 250.0,
         "best_platform": "qunar",
         "best_flight": "",
         "best_depart_time": "",
@@ -131,10 +131,10 @@
         "to": "HGH",
         "date": "2026-12-14",
         "per_platform": {
-          "qunar": 200.0,
-          "tongcheng": 200.0
+          "qunar": 250.0,
+          "tongcheng": 250.0
         },
-        "min_price": 200.0,
+        "min_price": 250.0,
         "best_platform": "qunar",
         "best_flight": "",
         "best_depart_time": "",
@@ -145,9 +145,9 @@
         "to": "CAN",
         "date": "2026-12-11",
         "per_platform": {
-          "tongcheng": 300.0
+          "tongcheng": 200.0
         },
-        "min_price": 300.0,
+        "min_price": 200.0,
         "best_platform": "tongcheng",
         "best_flight": "",
         "best_depart_time": "",
@@ -158,11 +158,11 @@
         "to": "CAN",
         "date": "2026-12-12",
         "per_platform": {
-          "qunar": 300.0,
-          "tongcheng": 300.0
+          "qunar": 210.0,
+          "tongcheng": 200.0
         },
-        "min_price": 300.0,
-        "best_platform": "qunar",
+        "min_price": 200.0,
+        "best_platform": "tongcheng",
         "best_flight": "",
         "best_depart_time": "",
         "best_arrive_time": ""
@@ -172,54 +172,54 @@
       "2026-12-12": {
         "qunar": [
           {
-            "t": "2026-12-13 05:11:56",
-            "v": 300.0
+            "t": "2026-12-13 22:45:36",
+            "v": 210.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-13 05:12:47",
-            "v": 300.0
+            "t": "2026-12-13 22:46:17",
+            "v": 200.0
           }
         ]
       },
       "2026-12-11": {
         "tongcheng": [
           {
-            "t": "2026-12-13 05:12:22",
-            "v": 300.0
+            "t": "2026-12-13 22:45:57",
+            "v": 200.0
           }
         ]
       },
       "2026-12-13": {
         "qunar": [
           {
-            "t": "2026-12-13 05:18:16",
-            "v": 300.0
+            "t": "2026-12-13 22:51:29",
+            "v": 250.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-13 05:18:41",
-            "v": 300.0
+            "t": "2026-12-13 22:52:07",
+            "v": 250.0
           }
         ]
       },
       "2026-12-14": {
         "qunar": [
           {
-            "t": "2026-12-13 05:18:23",
-            "v": 200.0
+            "t": "2026-12-13 22:51:39",
+            "v": 250.0
           }
         ],
         "tongcheng": [
           {
-            "t": "2026-12-13 05:19:07",
-            "v": 200.0
+            "t": "2026-12-13 22:52:32",
+            "v": 250.0
           }
         ]
       }
     },
-    "generated_at": "2026-12-13T05:20:21.332959Z"
+    "generated_at": "2026-12-13T22:53:38.321918Z"
   }
 }
