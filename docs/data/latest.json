@@ -22,7 +22,7 @@
         "tongcheng"
       ],
       "threshold": 0,
-      "query_time": "2026-12-26 18:08:50"
+      "query_time": "2026-12-26 22:52:08"
     },
     "results": [
       {
@@ -30,24 +30,24 @@
         "from": "HGH",
         "to": "CAN",
         "date": "2026-12-11",
-        "price": 220.0,
+        "price": 240.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-26 18:01:47"
+        "fetched_at": "2026-12-26 22:44:40"
       },
       {
         "platform": "tongcheng",
         "from": "HGH",
         "to": "CAN",
         "date": "2026-12-12",
-        "price": 220.0,
+        "price": 240.0,
         "airline": "",
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-26 18:02:10"
+        "fetched_at": "2026-12-26 22:45:05"
       },
       {
         "platform": "tongcheng",
@@ -59,7 +59,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-26 18:08:27"
+        "fetched_at": "2026-12-26 22:51:45"
       },
       {
         "platform": "tongcheng",
@@ -71,7 +71,7 @@
         "flight_no": "",
         "depart_time": "",
         "arrive_time": "",
-        "fetched_at": "2026-12-26 18:08:50"
+        "fetched_at": "2026-12-26 22:52:08"
       }
     ],
     "summary": [
@@ -106,9 +106,9 @@
         "to": "CAN",
         "date": "2026-12-11",
         "per_platform": {
-          "tongcheng": 220.0
+          "tongcheng": 240.0
         },
-        "min_price": 220.0,
+        "min_price": 240.0,
         "best_platform": "tongcheng",
         "best_flight": "",
         "best_depart_time": "",
@@ -119,9 +119,9 @@
         "to": "CAN",
         "date": "2026-12-12",
         "per_platform": {
-          "tongcheng": 220.0
+          "tongcheng": 240.0
         },
-        "min_price": 220.0,
+        "min_price": 240.0,
         "best_platform": "tongcheng",
         "best_flight": "",
         "best_depart_time": "",
@@ -132,23 +132,23 @@
       "2026-12-11": {
         "tongcheng": [
           {
-            "t": "2026-12-26 18:01:47",
-            "v": 220.0
+            "t": "2026-12-26 22:44:40",
+            "v": 240.0
           }
         ]
       },
       "2026-12-12": {
         "tongcheng": [
           {
-            "t": "2026-12-26 18:02:10",
-            "v": 220.0
+            "t": "2026-12-26 22:45:05",
+            "v": 240.0
           }
         ]
       },
       "2026-12-13": {
         "tongcheng": [
           {
-            "t": "2026-12-26 18:08:27",
+            "t": "2026-12-26 22:51:45",
             "v": 200.0
           }
         ]
@@ -156,12 +156,12 @@
       "2026-12-14": {
         "tongcheng": [
           {
-            "t": "2026-12-26 18:08:50",
+            "t": "2026-12-26 22:52:08",
             "v": 200.0
           }
         ]
       }
     },
-    "generated_at": "2026-12-26T18:09:54.098486Z"
+    "generated_at": "2026-12-26T22:53:07.893670Z"
   }
 }
